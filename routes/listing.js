@@ -8,19 +8,19 @@ const listingController = require("../controller/listings.js");
 const { showListing, createListing } = require("../controller/listings.js");
 const {storage}= require("../cloudConfig.js")
 const multer = require("multer");
-const upload = multer({ dest:"storage"});
+const upload = multer({storage});
 
 router
     .route("/")
     .get(wrapAsync(listingController.index))
-    .post(isLoggedIn,validateListing,upload.single('listing[image]'),wrapAsync(listingController.createListing));
+    .post(isLoggedIn,upload.single('listing[image]'),validateListing,wrapAsync(listingController.createListing));
 
 router.get("/new",isLoggedIn,listingController.renderNewForm);
 
 router
     .route("/:id")
     .get(wrapAsync(listingController.showListing))
-    .put(isLoggedIn,isOwner,validateListing,wrapAsync(listingController.updateListing))
+    .put(isLoggedIn,isOwner,upload.single('listing[image]'),validateListing,wrapAsync(listingController.updateListing))
     .delete(isLoggedIn,isOwner,wrapAsync(listingController.destroyListing));
 
 

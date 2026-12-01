@@ -1,6 +1,4 @@
 const Listing = require("../models/listing");
-const multer= require("multer");
-const upload= multer({dest:'uploads/'});
 module.exports.index= async (req,res)=>{
     const allListings= await Listing.find({});
     res.render("listings/index.ejs",{allListings});
@@ -16,6 +14,8 @@ module.exports.showListing = async(req,res)=>{
         req.flash("error","Listing you requested for does not exist");
         res.redirect("/listings");
     }
+    console.log(listing.image);
+    console.log(listing.image.url);
     res.render("listings/show.ejs", { listing });
 };
 
@@ -36,13 +36,21 @@ module.exports.renderEditForm = async (req,res)=>{
     const listing= await Listing.findById(id);
     if(!listing){
         req.flash("error","Listing you requested fro does not exist");
-        res.redirect("/listings");
+        return res.redirect("/listings");
     }
+    res.render("listings/edit.ejs", { listing });
 };
 
 module.exports.updateListing = async (req,res)=>{
     let {id}=req.params;
-    await Listing.findByIdAndUpdate(id,{...req.body.listing});
+    
+    let listing= await Listing.findByIdAndUpdate(id,{...req.body.listing});
+    if(typeof req.file!="undefined"){
+    let url = `/storage/${req.file.filename}`;
+    let filename = req.file.filename;
+    listing.image = { url,filename };
+    listing.save();
+    }
     req.flash("success","Listing Updated!");
     res.redirect(`/listings/${id}`);
 };

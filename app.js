@@ -20,6 +20,8 @@ const User=require("./models/user.js");
 const listingRouter = require("./routes/listing.js");
 const reviewRouter= require("./routes/review.js");
 const userRouter= require("./routes/user.js");
+
+app.use("/storage", express.static(path.join(__dirname, "storage")));
 main()
 .then(()=>{
     console.log("Connected to db");
