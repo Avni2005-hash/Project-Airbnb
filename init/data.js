@@ -9,7 +9,11 @@ const sampleListings = [
         },
         price: 2500,
         location: "Goa",
-        country: "India"
+        country: "India",
+        geometry: {
+            type: "Point",
+            coordinates: [73.8567, 15.4909]
+        }
     },
     {
         title: "Beautiful Mountain Cottage",
@@ -20,7 +24,11 @@ const sampleListings = [
         },
         price: 1800,
         location: "Manali",
-        country: "India"
+        country: "India",
+        geometry: {
+            type: "Point",
+            coordinates: [77.1892, 32.2396]
+        }
     },
     {
         title: "Modern City Apartment",
@@ -31,7 +39,11 @@ const sampleListings = [
         },
         price: 3000,
         location: "Mumbai",
-        country: "India"
+        country: "India",
+        geometry: {
+            type: "Point",
+            coordinates: [72.8777, 19.0760]
+        }
     },
     {
         title: "Peaceful Lake House",
@@ -42,7 +54,11 @@ const sampleListings = [
         },
         price: 2200,
         location: "Udaipur",
-        country: "India"
+        country: "India",
+        geometry: {
+            type: "Point",
+            coordinates: [73.7125, 24.5854]
+        }
     },
     {
         title: "Luxury Villa with Swimming Pool",
@@ -53,7 +69,11 @@ const sampleListings = [
         },
         price: 5000,
         location: "Bali",
-        country: "Indonesia"
+        country: "Indonesia",
+        geometry: {
+            type: "Point",
+            coordinates: [115.1889, -8.4095]
+        }
     },
     {
         title: "Cozy Wooden Cabin",
@@ -64,7 +84,11 @@ const sampleListings = [
         },
         price: 1500,
         location: "Shimla",
-        country: "India"
+        country: "India",
+        geometry: {
+            type: "Point",
+            coordinates: [77.1734, 31.1048]
+        }
     },
     {
         title: "Seaside Luxury Resort",
@@ -75,7 +99,11 @@ const sampleListings = [
         },
         price: 4500,
         location: "Kerala",
-        country: "India"
+        country: "India",
+        geometry: {
+            type: "Point",
+            coordinates: [76.2673, 9.9312]
+        }
     },
     {
         title: "Traditional Heritage Home",
@@ -86,7 +114,11 @@ const sampleListings = [
         },
         price: 2800,
         location: "Jaipur",
-        country: "India"
+        country: "India",
+        geometry: {
+            type: "Point",
+            coordinates: [75.7873, 26.9124]
+        }
     },
     {
         title: "Snow View Resort",
@@ -97,7 +129,11 @@ const sampleListings = [
         },
         price: 3500,
         location: "Srinagar",
-        country: "India"
+        country: "India",
+        geometry: {
+            type: "Point",
+            coordinates: [74.7973, 34.0837]
+        }
     },
     {
         title: "Tropical Beach Bungalow",
@@ -108,8 +144,12 @@ const sampleListings = [
         },
         price: 3200,
         location: "Phuket",
-        country: "Thailand"
-    },
+        country: "Thailand",
+        geometry: {
+            type: "Point",
+            coordinates: [98.3381, 7.8804]
+        }
+    }
 ];
 
 module.exports = { data: sampleListings };
