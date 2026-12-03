@@ -4,9 +4,12 @@ const mapToken = process.env.MAP_TOKEN;
 const geocodingClient = mbxGeocoding({accessToken: mapToken});
 
 module.exports.index= async (req,res)=>{
-    let {category}= req.query;
+    let {category,search}= req.query;
     let allListings;
-    if(category){
+    if(search){
+        allListings = await Listing.find({location:search});
+    }
+    else if(category){
         allListings = await Listing.find({ category: category});
     }else{
         allListings= await Listing.find({});
