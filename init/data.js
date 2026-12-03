@@ -1,4 +1,3 @@
-
 const sampleListings = [
     {
         title: "Luxury Beach House",
@@ -13,7 +12,8 @@ const sampleListings = [
         geometry: {
             type: "Point",
             coordinates: [73.8567, 15.4909]
-        }
+        },
+        category: ["beach", "room", "trending", "pool"]
     },
     {
         title: "Beautiful Mountain Cottage",
@@ -28,7 +28,8 @@ const sampleListings = [
         geometry: {
             type: "Point",
             coordinates: [77.1892, 32.2396]
-        }
+        },
+        category: ["mountains", "snow", "room", "camp"]
     },
     {
         title: "Modern City Apartment",
@@ -43,7 +44,8 @@ const sampleListings = [
         geometry: {
             type: "Point",
             coordinates: [72.8777, 19.0760]
-        }
+        },
+        category: ["room", "iconic_city", "trending"]
     },
     {
         title: "Peaceful Lake House",
@@ -58,7 +60,8 @@ const sampleListings = [
         geometry: {
             type: "Point",
             coordinates: [73.7125, 24.5854]
-        }
+        },
+        category: ["room", "farm", "trending"]
     },
     {
         title: "Luxury Villa with Swimming Pool",
@@ -73,7 +76,8 @@ const sampleListings = [
         geometry: {
             type: "Point",
             coordinates: [115.1889, -8.4095]
-        }
+        },
+        category: ["pool", "beach", "room", "trending"]
     },
     {
         title: "Cozy Wooden Cabin",
@@ -88,7 +92,8 @@ const sampleListings = [
         geometry: {
             type: "Point",
             coordinates: [77.1734, 31.1048]
-        }
+        },
+        category: ["mountains", "camp", "farm", "snow"]
     },
     {
         title: "Seaside Luxury Resort",
@@ -103,7 +108,8 @@ const sampleListings = [
         geometry: {
             type: "Point",
             coordinates: [76.2673, 9.9312]
-        }
+        },
+        category: ["beach", "pool", "room", "trending"]
     },
     {
         title: "Traditional Heritage Home",
@@ -118,7 +124,8 @@ const sampleListings = [
         geometry: {
             type: "Point",
             coordinates: [75.7873, 26.9124]
-        }
+        },
+        category: ["castle", "iconic_city", "room"]
     },
     {
         title: "Snow View Resort",
@@ -133,7 +140,8 @@ const sampleListings = [
         geometry: {
             type: "Point",
             coordinates: [74.7973, 34.0837]
-        }
+        },
+        category: ["snow", "mountains", "arctic", "room"]
     },
     {
         title: "Tropical Beach Bungalow",
@@ -148,7 +156,8 @@ const sampleListings = [
         geometry: {
             type: "Point",
             coordinates: [98.3381, 7.8804]
-        }
+        },
+        category: ["beach", "room", "pool", "trending"]
     }
 ];
 
