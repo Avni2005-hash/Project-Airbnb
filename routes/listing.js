@@ -1,7 +1,7 @@
 const express = require("express");
 const router=express.Router();
 const wrapAsync =require("../utils/wrapAsync.js");
-const Listing=require("C:/Users/HP/Desktop/HTML_Class/Project_Airbnb/models/listing.js");
+const Listing=require("../models/listing.js");
 const {isLoggedIn,isOwner,validateListing} = require("../middleware.js");
 
 const listingController = require("../controller/listings.js");
