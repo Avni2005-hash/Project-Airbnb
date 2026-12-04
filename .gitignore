@@ -5,3 +5,4 @@ classroom/
 !.env.example
 storage
 **/.DS_Store
+wanderlust_pass.txt
