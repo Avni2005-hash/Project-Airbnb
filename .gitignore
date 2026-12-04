@@ -4,3 +4,4 @@ classroom/
 .env.*
 !.env.example
 storage
+**/.DS_Store
